@@ -1,0 +1,9 @@
+Domain name: NMG.com
+OUs created: Finance, HR, IT, Operations
+Security groups created: Finance-Users, HR-Users, IT-Users, Operations-Users
+Purpose of each OU: 
+Finance: This contains finance users (auditors, accountants, legal team) and security groups for access to finance resources and finance specific policies.
+HR: This represents HR user (people operations and enablement team) accounts and security groups for access to HR resources and HR specific polices
+IT: This represents IT user (help desk and security team) accounts and security groups for access to IT resources and IT specific polices
+Operations: This represents Operations user accounts (leadership and marketing team) and security groups for access to opeartions resources and operations specific polices
+Date completed: 12/27/26
