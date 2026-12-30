@@ -1,0 +1,28 @@
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+Issue reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+
+Root Cause
+The user's account was incorrectly placed in the Operations Organizational Unit (OU) and assigned to the Operations-Users security group instead of the HR OU and HR-Users security group. This resulted in incorrect departmental access permissions and policy assignments.
+
+Resolution
+Moved the user account from the Operations OU to the HR OU.
+Removed the user from the Operations-Users security group.
+Added the user to the HR-Users security group.
+
+Verification
+Verified the user's updated OU placement and security group memberships in Active Directory. Captured screenshots as evidence of the corrected configuration.
+
+IAM and Security Concepts Applied
+Root cause analysis
+Access troubleshooting
+Access provisioning and revocation
+Role-based access control (RBAC)
+Principle of least privilege
+Group Policy management concepts
+Ticket resolution and documentation
+
+
+Date resolved: 12/29/2026
+
+Resolved by: Adesola(Dee) Tella
