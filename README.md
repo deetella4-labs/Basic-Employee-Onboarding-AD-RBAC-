@@ -7,7 +7,7 @@
 * I rebuilt Northstar Medical Group's Active Directory environment from scratch by creating a new domain, NMG.com, and configuring a domain controller. I designed a structured Organizational Unit (OU) hierarchy for four department: Finance, HR, IT, and Operations. I created department-specific security groups and implemented a flat RBAC model to manage access based on departmental responsibilities. I provisioned 15 user accounts, placed them in their appropriate OUs, and assigned them to the corresponding security groups following the principle of least privilege. I also investigated and resolved a simulated access-related support ticket, correcting an employee's OU placement and security group membership to align with her job responsibilities.
 
 ## Video Walkthrough
-Coming soon!
+https://www.loom.com/share/80feeb323e994b0d979633abd2b4a0e1
 
 ## Tools Used
 * Windows Server
